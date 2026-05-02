@@ -1,0 +1,4485 @@
+[
+  {
+    "id": "more-synodic-period",
+    "koName": "회합주기",
+    "enName": "Synodic Period",
+    "aliases": [
+      "synodic period"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "지구에서 보아 천체가 같은 배치로 다시 돌아오는 데 걸리는 시간.",
+    "deepExplanation": "회합주기(Synodic Period)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 지구에서 보아 천체가 같은 배치로 다시 돌아오는 데 걸리는 시간라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Synodic",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-sidereal-period",
+    "koName": "항성주기",
+    "enName": "Sidereal Period",
+    "aliases": [
+      "sidereal period"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "배경별을 기준으로 천체가 한 바퀴 공전하거나 자전하는 데 걸리는 시간.",
+    "deepExplanation": "항성주기(Sidereal Period)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 배경별을 기준으로 천체가 한 바퀴 공전하거나 자전하는 데 걸리는 시간라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Sidereal",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-opposition",
+    "koName": "충",
+    "enName": "Opposition",
+    "aliases": [
+      "opposition"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "외행성이 하늘에서 태양과 반대 방향에 놓이는 배치.",
+    "deepExplanation": "충(Opposition)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 외행성이 하늘에서 태양과 반대 방향에 놓이는 배치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Opposition",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-conjunction",
+    "koName": "합",
+    "enName": "Conjunction",
+    "aliases": [
+      "conjunction"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "두 천체가 하늘에서 거의 같은 방향에 놓이는 배치.",
+    "deepExplanation": "합(Conjunction)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 두 천체가 하늘에서 거의 같은 방향에 놓이는 배치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Conjunction",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-elongation",
+    "koName": "이각",
+    "enName": "Elongation",
+    "aliases": [
+      "elongation"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양과 행성이 하늘에서 벌어진 각거리.",
+    "deepExplanation": "이각(Elongation)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양과 행성이 하늘에서 벌어진 각거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Elongation",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-perihelion",
+    "koName": "근일점",
+    "enName": "Perihelion",
+    "aliases": [
+      "perihelion"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 주위를 도는 천체가 태양에 가장 가까워지는 궤도 위치.",
+    "deepExplanation": "근일점(Perihelion)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 주위를 도는 천체가 태양에 가장 가까워지는 궤도 위치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Perihelion",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-aphelion",
+    "koName": "원일점",
+    "enName": "Aphelion",
+    "aliases": [
+      "aphelion"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 주위를 도는 천체가 태양에서 가장 멀어지는 궤도 위치.",
+    "deepExplanation": "원일점(Aphelion)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 주위를 도는 천체가 태양에서 가장 멀어지는 궤도 위치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Aphelion",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-periapsis",
+    "koName": "근점",
+    "enName": "Periapsis",
+    "aliases": [
+      "periapsis"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "궤도 운동에서 중심 천체에 가장 가까운 지점.",
+    "deepExplanation": "근점(Periapsis)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 궤도 운동에서 중심 천체에 가장 가까운 지점라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Periapsis",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-apoapsis",
+    "koName": "원점",
+    "enName": "Apoapsis",
+    "aliases": [
+      "apoapsis"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "궤도 운동에서 중심 천체에서 가장 먼 지점.",
+    "deepExplanation": "원점(Apoapsis)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 궤도 운동에서 중심 천체에서 가장 먼 지점라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Apoapsis",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-eccentricity",
+    "koName": "이심률",
+    "enName": "Eccentricity",
+    "aliases": [
+      "eccentricity"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "궤도가 원에서 얼마나 벗어났는지를 나타내는 값.",
+    "deepExplanation": "이심률(Eccentricity)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 궤도가 원에서 얼마나 벗어났는지를 나타내는 값라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Eccentricity",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-inclination",
+    "koName": "궤도경사",
+    "enName": "Inclination",
+    "aliases": [
+      "inclination"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "기준면에 대해 궤도면이 기울어진 각도.",
+    "deepExplanation": "궤도경사(Inclination)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 기준면에 대해 궤도면이 기울어진 각도라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Inclination",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-obliquity",
+    "koName": "자전축 경사",
+    "enName": "Obliquity",
+    "aliases": [
+      "자전축경사",
+      "obliquity"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "천체의 자전축이 공전 궤도면에 대해 기울어진 정도.",
+    "deepExplanation": "자전축 경사(Obliquity)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 천체의 자전축이 공전 궤도면에 대해 기울어진 정도라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Obliquity",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-precession",
+    "koName": "세차운동",
+    "enName": "Precession",
+    "aliases": [
+      "precession"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "자전축이나 궤도 방향이 긴 시간에 걸쳐 원뿔 모양으로 도는 운동.",
+    "deepExplanation": "세차운동(Precession)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 자전축이나 궤도 방향이 긴 시간에 걸쳐 원뿔 모양으로 도는 운동라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Precession",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-nutation",
+    "koName": "장동",
+    "enName": "Nutation",
+    "aliases": [
+      "nutation"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "세차운동 위에 겹쳐지는 작은 주기적 흔들림.",
+    "deepExplanation": "장동(Nutation)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 세차운동 위에 겹쳐지는 작은 주기적 흔들림라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Nutation",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-libration",
+    "koName": "칭동",
+    "enName": "Libration",
+    "aliases": [
+      "libration"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "달처럼 조석 고정된 천체에서 조금 더 넓은 표면이 보이게 하는 흔들림.",
+    "deepExplanation": "칭동(Libration)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 달처럼 조석 고정된 천체에서 조금 더 넓은 표면이 보이게 하는 흔들림라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Libration",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-regolith",
+    "koName": "레골리스",
+    "enName": "Regolith",
+    "aliases": [
+      "regolith"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "암석 천체 표면을 덮은 부서진 먼지와 파편층.",
+    "deepExplanation": "레골리스(Regolith)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 암석 천체 표면을 덮은 부서진 먼지와 파편층라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Regolith",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-mare",
+    "koName": "달의 바다",
+    "enName": "Lunar Mare",
+    "aliases": [
+      "달의바다",
+      "lunar mare"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "달 표면의 어둡고 평탄한 현무암질 평원.",
+    "deepExplanation": "달의 바다(Lunar Mare)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 달 표면의 어둡고 평탄한 현무암질 평원라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Lunar",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-highlands",
+    "koName": "달의 고지",
+    "enName": "Lunar Highlands",
+    "aliases": [
+      "달의고지",
+      "lunar highlands"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "달에서 밝게 보이는 오래되고 충돌구가 많은 고지대.",
+    "deepExplanation": "달의 고지(Lunar Highlands)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 달에서 밝게 보이는 오래되고 충돌구가 많은 고지대라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Lunar",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-planetary-differentiation",
+    "koName": "행성분화",
+    "enName": "Planetary Differentiation",
+    "aliases": [
+      "planetary differentiation"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "밀도 차이로 금속 핵, 맨틀, 지각 같은 층이 나뉘는 과정.",
+    "deepExplanation": "행성분화(Planetary Differentiation)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 밀도 차이로 금속 핵, 맨틀, 지각 같은 층이 나뉘는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Planetary",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-core-mantle-crust",
+    "koName": "핵-맨틀-지각",
+    "enName": "Core-Mantle-Crust",
+    "aliases": [
+      "core-mantle-crust"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "분화된 암석 행성에서 볼 수 있는 대표적인 내부 층 구조.",
+    "deepExplanation": "핵-맨틀-지각(Core-Mantle-Crust)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 분화된 암석 행성에서 볼 수 있는 대표적인 내부 층 구조라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Core-Mantle-Crust",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-magnetosphere",
+    "koName": "자기권",
+    "enName": "Magnetosphere",
+    "aliases": [
+      "magnetosphere"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "행성 자기장이 태양풍을 밀어내며 만드는 보호 영역.",
+    "deepExplanation": "자기권(Magnetosphere)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 행성 자기장이 태양풍을 밀어내며 만드는 보호 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Magnetosphere",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-bow-shock",
+    "koName": "활꼴충격파",
+    "enName": "Bow Shock",
+    "aliases": [
+      "bow shock"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양풍이나 플라스마 흐름이 자기권 앞에서 급격히 느려지는 충격파.",
+    "deepExplanation": "활꼴충격파(Bow Shock)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양풍이나 플라스마 흐름이 자기권 앞에서 급격히 느려지는 충격파라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Bow",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-magnetotail",
+    "koName": "자기꼬리",
+    "enName": "Magnetotail",
+    "aliases": [
+      "magnetotail"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양풍에 의해 행성 자기권이 태양 반대쪽으로 길게 늘어난 부분.",
+    "deepExplanation": "자기꼬리(Magnetotail)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양풍에 의해 행성 자기권이 태양 반대쪽으로 길게 늘어난 부분라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Magnetotail",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-aurora",
+    "koName": "오로라",
+    "enName": "Aurora",
+    "aliases": [
+      "aurora"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "자기권 입자가 대기와 충돌해 극지방 하늘에 빛을 내는 현상.",
+    "deepExplanation": "오로라(Aurora)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 자기권 입자가 대기와 충돌해 극지방 하늘에 빛을 내는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Aurora",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-solar-cycle",
+    "koName": "태양활동주기",
+    "enName": "Solar Cycle",
+    "aliases": [
+      "solar cycle"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "흑점 수와 태양 자기 활동이 약 11년 주기로 변하는 현상.",
+    "deepExplanation": "태양활동주기(Solar Cycle)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 흑점 수와 태양 자기 활동이 약 11년 주기로 변하는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Solar",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-sunspot",
+    "koName": "흑점",
+    "enName": "Sunspot",
+    "aliases": [
+      "sunspot"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 표면에서 자기장이 강해 주변보다 어둡게 보이는 영역.",
+    "deepExplanation": "흑점(Sunspot)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 표면에서 자기장이 강해 주변보다 어둡게 보이는 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Sunspot",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-coronal-mass-ejection",
+    "koName": "코로나질량방출",
+    "enName": "Coronal Mass Ejection",
+    "aliases": [
+      "coronal mass ejection"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 코로나에서 거대한 플라스마와 자기장이 우주 공간으로 방출되는 사건.",
+    "deepExplanation": "코로나질량방출(Coronal Mass Ejection)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 코로나에서 거대한 플라스마와 자기장이 우주 공간으로 방출되는 사건라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Coronal",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-solar-flare",
+    "koName": "태양 플레어",
+    "enName": "Solar Flare",
+    "aliases": [
+      "태양플레어",
+      "solar flare"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 대기에서 자기 에너지가 갑자기 방출되는 폭발적 밝기 증가.",
+    "deepExplanation": "태양 플레어(Solar Flare)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 대기에서 자기 에너지가 갑자기 방출되는 폭발적 밝기 증가라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Solar",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-heliosphere",
+    "koName": "태양권",
+    "enName": "Heliosphere",
+    "aliases": [
+      "heliosphere"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양풍이 성간물질 속에 만들어 놓은 거대한 영역.",
+    "deepExplanation": "태양권(Heliosphere)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양풍이 성간물질 속에 만들어 놓은 거대한 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Heliosphere",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-heliopause",
+    "koName": "태양권계면",
+    "enName": "Heliopause",
+    "aliases": [
+      "heliopause"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양풍 압력과 성간물질 압력이 균형을 이루는 태양권의 바깥 경계.",
+    "deepExplanation": "태양권계면(Heliopause)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양풍 압력과 성간물질 압력이 균형을 이루는 태양권의 바깥 경계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Heliopause",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-parker-spiral",
+    "koName": "파커 나선",
+    "enName": "Parker Spiral",
+    "aliases": [
+      "파커나선",
+      "parker spiral"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양 자전 때문에 태양풍 속 자기장이 나선형으로 감기는 구조.",
+    "deepExplanation": "파커 나선(Parker Spiral)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양 자전 때문에 태양풍 속 자기장이 나선형으로 감기는 구조라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Parker",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-solar-constant",
+    "koName": "태양상수",
+    "enName": "Solar Constant",
+    "aliases": [
+      "solar constant"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "지구 궤도 거리에서 단위 면적이 받는 태양 복사 에너지.",
+    "deepExplanation": "태양상수(Solar Constant)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 지구 궤도 거리에서 단위 면적이 받는 태양 복사 에너지라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Solar",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-asteroid-belt",
+    "koName": "소행성대",
+    "enName": "Asteroid Belt",
+    "aliases": [
+      "asteroid belt"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "화성과 목성 사이에 소행성이 많이 모여 있는 영역.",
+    "deepExplanation": "소행성대(Asteroid Belt)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 화성과 목성 사이에 소행성이 많이 모여 있는 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Asteroid",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-zodiac",
+    "koName": "황도대",
+    "enName": "Zodiac",
+    "aliases": [
+      "zodiac"
+    ],
+    "category": "태양계와 천체",
+    "shortDefinition": "태양, 달, 행성이 주로 지나가는 하늘의 띠 모양 영역.",
+    "deepExplanation": "황도대(Zodiac)는 태양계와 천체에서 궤도, 표면, 태양 활동을 더 세밀하게 구분할 때 필요하다. 예: 태양, 달, 행성이 주로 지나가는 하늘의 띠 모양 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "planet",
+      "orbital-resonance",
+      "stellar-wind"
+    ],
+    "tags": [
+      "태양계와",
+      "Zodiac",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-bok-globule",
+    "koName": "복구상체",
+    "enName": "Bok Globule",
+    "aliases": [
+      "bok globule"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "별 탄생 전 단계의 작고 어두운 조밀한 분자구름.",
+    "deepExplanation": "복구상체(Bok Globule)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 별 탄생 전 단계의 작고 어두운 조밀한 분자구름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Bok",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-herbig-haro-object",
+    "koName": "허빅-아로 천체",
+    "enName": "Herbig-Haro Object",
+    "aliases": [
+      "허빅-아로천체",
+      "herbig-haro object"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "젊은 별의 제트가 주변 가스와 충돌해 빛나는 작은 성운 구조.",
+    "deepExplanation": "허빅-아로 천체(Herbig-Haro Object)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 젊은 별의 제트가 주변 가스와 충돌해 빛나는 작은 성운 구조라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Herbig-Haro",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-bipolar-outflow",
+    "koName": "쌍극분출",
+    "enName": "Bipolar Outflow",
+    "aliases": [
+      "bipolar outflow"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "원시별 양쪽 방향으로 물질이 빠르게 빠져나가는 흐름.",
+    "deepExplanation": "쌍극분출(Bipolar Outflow)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 원시별 양쪽 방향으로 물질이 빠르게 빠져나가는 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Bipolar",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-stellar-jet",
+    "koName": "항성 제트",
+    "enName": "Stellar Jet",
+    "aliases": [
+      "항성제트",
+      "stellar jet"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "젊은 별이나 강착 천체에서 좁은 방향으로 분출되는 고속 물질 흐름.",
+    "deepExplanation": "항성 제트(Stellar Jet)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 젊은 별이나 강착 천체에서 좁은 방향으로 분출되는 고속 물질 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Stellar",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-accretion-rate",
+    "koName": "강착률",
+    "enName": "Accretion Rate",
+    "aliases": [
+      "accretion rate"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "중심 천체로 단위 시간에 유입되는 물질의 양.",
+    "deepExplanation": "강착률(Accretion Rate)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 중심 천체로 단위 시간에 유입되는 물질의 양라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Accretion",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-deuterium-burning",
+    "koName": "중수소 연소",
+    "enName": "Deuterium Burning",
+    "aliases": [
+      "중수소연소",
+      "deuterium burning"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "갈색왜성이나 원시별에서 중수소가 핵융합되는 과정.",
+    "deepExplanation": "중수소 연소(Deuterium Burning)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 갈색왜성이나 원시별에서 중수소가 핵융합되는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Deuterium",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-lithium-burning",
+    "koName": "리튬 연소",
+    "enName": "Lithium Burning",
+    "aliases": [
+      "리튬연소",
+      "lithium burning"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "별 내부 온도가 충분히 높을 때 리튬이 핵반응으로 사라지는 과정.",
+    "deepExplanation": "리튬 연소(Lithium Burning)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 별 내부 온도가 충분히 높을 때 리튬이 핵반응으로 사라지는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Lithium",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-convective-zone",
+    "koName": "대류층",
+    "enName": "Convective Zone",
+    "aliases": [
+      "convective zone"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "뜨거운 물질이 오르내리며 에너지를 운반하는 별 내부 영역.",
+    "deepExplanation": "대류층(Convective Zone)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 뜨거운 물질이 오르내리며 에너지를 운반하는 별 내부 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Convective",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-radiative-zone",
+    "koName": "복사층",
+    "enName": "Radiative Zone",
+    "aliases": [
+      "radiative zone"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "광자가 흡수와 재방출을 반복하며 에너지를 운반하는 별 내부 영역.",
+    "deepExplanation": "복사층(Radiative Zone)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 광자가 흡수와 재방출을 반복하며 에너지를 운반하는 별 내부 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Radiative",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-photosphere",
+    "koName": "광구",
+    "enName": "Photosphere",
+    "aliases": [
+      "photosphere"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "별에서 가시광선이 주로 빠져나오는 겉보기 표면.",
+    "deepExplanation": "광구(Photosphere)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 별에서 가시광선이 주로 빠져나오는 겉보기 표면라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Photosphere",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-chromosphere",
+    "koName": "채층",
+    "enName": "Chromosphere",
+    "aliases": [
+      "chromosphere"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "광구 위에 있는 비교적 얇고 붉은 빛을 내는 태양 대기층.",
+    "deepExplanation": "채층(Chromosphere)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 광구 위에 있는 비교적 얇고 붉은 빛을 내는 태양 대기층라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Chromosphere",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-corona",
+    "koName": "코로나",
+    "enName": "Corona",
+    "aliases": [
+      "corona"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "태양과 별의 바깥쪽에 있는 매우 뜨거운 희박한 대기.",
+    "deepExplanation": "코로나(Corona)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 태양과 별의 바깥쪽에 있는 매우 뜨거운 희박한 대기라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Corona",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-granulation",
+    "koName": "쌀알무늬",
+    "enName": "Granulation",
+    "aliases": [
+      "granulation"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "태양 광구에서 대류 세포가 쌀알처럼 보이는 패턴.",
+    "deepExplanation": "쌀알무늬(Granulation)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 태양 광구에서 대류 세포가 쌀알처럼 보이는 패턴라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Granulation",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-differential-rotation",
+    "koName": "차등자전",
+    "enName": "Differential Rotation",
+    "aliases": [
+      "differential rotation"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "별이나 행성의 위도마다 자전 속도가 다른 현상.",
+    "deepExplanation": "차등자전(Differential Rotation)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 별이나 행성의 위도마다 자전 속도가 다른 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Differential",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-stellar-activity",
+    "koName": "항성활동",
+    "enName": "Stellar Activity",
+    "aliases": [
+      "stellar activity"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "흑점, 플레어, 자기장 변화처럼 별 표면과 대기에서 나타나는 활동.",
+    "deepExplanation": "항성활동(Stellar Activity)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 흑점, 플레어, 자기장 변화처럼 별 표면과 대기에서 나타나는 활동라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Stellar",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-flaring-star",
+    "koName": "플레어 별",
+    "enName": "Flaring Star",
+    "aliases": [
+      "플레어별",
+      "flaring star"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "자기 활동으로 갑작스러운 밝기 증가를 자주 보이는 별.",
+    "deepExplanation": "플레어 별(Flaring Star)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 자기 활동으로 갑작스러운 밝기 증가를 자주 보이는 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Flaring",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-flare-star",
+    "koName": "섬광성",
+    "enName": "Flare Star",
+    "aliases": [
+      "flare star"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "짧고 강한 플레어를 반복적으로 일으키는 낮은 질량의 별.",
+    "deepExplanation": "섬광성(Flare Star)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 짧고 강한 플레어를 반복적으로 일으키는 낮은 질량의 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Flare",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-variable-star",
+    "koName": "변광성",
+    "enName": "Variable Star",
+    "aliases": [
+      "variable star"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "밝기가 시간에 따라 변하는 별.",
+    "deepExplanation": "변광성(Variable Star)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 밝기가 시간에 따라 변하는 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Variable",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-mira-variable",
+    "koName": "미라형 변광성",
+    "enName": "Mira Variable",
+    "aliases": [
+      "미라형변광성",
+      "mira variable"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "긴 주기와 큰 밝기 변화를 보이는 늙은 적색거성 변광성.",
+    "deepExplanation": "미라형 변광성(Mira Variable)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 긴 주기와 큰 밝기 변화를 보이는 늙은 적색거성 변광성라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Mira",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-delta-scuti-variable",
+    "koName": "방패자리 델타형 변광성",
+    "enName": "Delta Scuti Variable",
+    "aliases": [
+      "방패자리델타형변광성",
+      "delta scuti variable"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "짧은 주기로 맥동하는 중간질량 별.",
+    "deepExplanation": "방패자리 델타형 변광성(Delta Scuti Variable)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 짧은 주기로 맥동하는 중간질량 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Delta",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-beta-cephei-variable",
+    "koName": "세페우스자리 베타형 변광성",
+    "enName": "Beta Cephei Variable",
+    "aliases": [
+      "세페우스자리베타형변광성",
+      "beta cephei variable"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "무거운 푸른 별에서 나타나는 짧은 주기의 맥동 변광성.",
+    "deepExplanation": "세페우스자리 베타형 변광성(Beta Cephei Variable)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 무거운 푸른 별에서 나타나는 짧은 주기의 맥동 변광성라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Beta",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-luminous-blue-variable",
+    "koName": "고광도 청색변광성",
+    "enName": "Luminous Blue Variable",
+    "aliases": [
+      "고광도청색변광성",
+      "luminous blue variable"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "매우 무겁고 불안정해 큰 질량 손실과 밝기 변화를 보이는 별.",
+    "deepExplanation": "고광도 청색변광성(Luminous Blue Variable)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 매우 무겁고 불안정해 큰 질량 손실과 밝기 변화를 보이는 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Luminous",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-red-supergiant",
+    "koName": "적색초거성",
+    "enName": "Red Supergiant",
+    "aliases": [
+      "red supergiant"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "무거운 별이 말기에 팽창해 차갑고 거대한 외피를 가진 단계.",
+    "deepExplanation": "적색초거성(Red Supergiant)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 무거운 별이 말기에 팽창해 차갑고 거대한 외피를 가진 단계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Red",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-yellow-supergiant",
+    "koName": "황색초거성",
+    "enName": "Yellow Supergiant",
+    "aliases": [
+      "yellow supergiant"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "초거성 진화 과정에서 중간 표면온도를 가진 밝은 별.",
+    "deepExplanation": "황색초거성(Yellow Supergiant)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 초거성 진화 과정에서 중간 표면온도를 가진 밝은 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Yellow",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-carbon-star",
+    "koName": "탄소별",
+    "enName": "Carbon Star",
+    "aliases": [
+      "carbon star"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "대기 중 탄소가 산소보다 많아 분자 흡수선이 강한 늙은 별.",
+    "deepExplanation": "탄소별(Carbon Star)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 대기 중 탄소가 산소보다 많아 분자 흡수선이 강한 늙은 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Carbon",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-s-process",
+    "koName": "느린 중성자 포획 과정",
+    "enName": "S-Process",
+    "aliases": [
+      "느린중성자포획과정",
+      "s-process"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "중성자를 천천히 포획해 무거운 원소를 만드는 핵합성 과정.",
+    "deepExplanation": "느린 중성자 포획 과정(S-Process)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 중성자를 천천히 포획해 무거운 원소를 만드는 핵합성 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "S-Process",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-r-process",
+    "koName": "빠른 중성자 포획 과정",
+    "enName": "R-Process",
+    "aliases": [
+      "빠른중성자포획과정",
+      "r-process"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "초신성이나 중성자별 병합 같은 극한 환경에서 무거운 원소를 빠르게 만드는 과정.",
+    "deepExplanation": "빠른 중성자 포획 과정(R-Process)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 초신성이나 중성자별 병합 같은 극한 환경에서 무거운 원소를 빠르게 만드는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "R-Process",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-p-process",
+    "koName": "양성자 풍부 핵합성",
+    "enName": "P-Process",
+    "aliases": [
+      "양성자풍부핵합성",
+      "p-process"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "중성자 부족 동위원소를 만드는 핵합성 경로.",
+    "deepExplanation": "양성자 풍부 핵합성(P-Process)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 중성자 부족 동위원소를 만드는 핵합성 경로라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "P-Process",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-helium-flash",
+    "koName": "헬륨섬광",
+    "enName": "Helium Flash",
+    "aliases": [
+      "helium flash"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "저질량 적색거성 중심에서 헬륨 핵융합이 급격히 시작되는 사건.",
+    "deepExplanation": "헬륨섬광(Helium Flash)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 저질량 적색거성 중심에서 헬륨 핵융합이 급격히 시작되는 사건라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Helium",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-common-envelope",
+    "koName": "공통외피",
+    "enName": "Common Envelope",
+    "aliases": [
+      "common envelope"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "쌍성의 한 별 외피가 동반성을 감싸며 궤도가 급격히 줄어드는 단계.",
+    "deepExplanation": "공통외피(Common Envelope)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 쌍성의 한 별 외피가 동반성을 감싸며 궤도가 급격히 줄어드는 단계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Common",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-mass-transfer",
+    "koName": "질량전달",
+    "enName": "Mass Transfer",
+    "aliases": [
+      "mass transfer"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "쌍성에서 한 별의 물질이 다른 별로 이동하는 과정.",
+    "deepExplanation": "질량전달(Mass Transfer)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 쌍성에서 한 별의 물질이 다른 별로 이동하는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Mass",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-accretion-powered-pulsar",
+    "koName": "강착동력 펄서",
+    "enName": "Accretion-Powered Pulsar",
+    "aliases": [
+      "강착동력펄서",
+      "accretion-powered pulsar"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "동반성 물질을 받는 중성자별이 강착 에너지로 펄스를 내는 계.",
+    "deepExplanation": "강착동력 펄서(Accretion-Powered Pulsar)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 동반성 물질을 받는 중성자별이 강착 에너지로 펄스를 내는 계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Accretion-Powered",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-millisecond-pulsar",
+    "koName": "밀리초 펄서",
+    "enName": "Millisecond Pulsar",
+    "aliases": [
+      "밀리초펄서",
+      "millisecond pulsar"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "매우 빠르게 회전해 밀리초 단위 주기를 가진 펄서.",
+    "deepExplanation": "밀리초 펄서(Millisecond Pulsar)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 매우 빠르게 회전해 밀리초 단위 주기를 가진 펄서라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Millisecond",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-pulsar-wind-nebula",
+    "koName": "펄서풍성운",
+    "enName": "Pulsar Wind Nebula",
+    "aliases": [
+      "pulsar wind nebula"
+    ],
+    "category": "별과 항성진화",
+    "shortDefinition": "펄서에서 나온 입자 바람이 주변 물질과 상호작용해 빛나는 성운.",
+    "deepExplanation": "펄서풍성운(Pulsar Wind Nebula)는 별과 항성진화에서 별의 내부 구조와 진화 경로를 더 정밀하게 설명할 때 쓰인다. 예: 펄서에서 나온 입자 바람이 주변 물질과 상호작용해 빛나는 성운라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "main-sequence",
+      "nuclear-fusion",
+      "supernova"
+    ],
+    "tags": [
+      "별과",
+      "Pulsar",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-de-vaucouleurs-profile",
+    "koName": "드보쿨뢰르 윤곽",
+    "enName": "De Vaucouleurs Profile",
+    "aliases": [
+      "드보쿨뢰르윤곽",
+      "de vaucouleurs profile"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "타원은하 밝기 분포를 나타내는 대표적인 표면밝기 법칙.",
+    "deepExplanation": "드보쿨뢰르 윤곽(De Vaucouleurs Profile)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 타원은하 밝기 분포를 나타내는 대표적인 표면밝기 법칙라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "De",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-exponential-disk",
+    "koName": "지수원반",
+    "enName": "Exponential Disk",
+    "aliases": [
+      "exponential disk"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "나선은하 원반 밝기가 반지름에 따라 지수적으로 감소하는 구조.",
+    "deepExplanation": "지수원반(Exponential Disk)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 나선은하 원반 밝기가 반지름에 따라 지수적으로 감소하는 구조라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Exponential",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-sersic-index",
+    "koName": "세르식 지수",
+    "enName": "Sersic Index",
+    "aliases": [
+      "세르식지수",
+      "sersic index"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하 표면밝기 분포의 집중도를 나타내는 매개변수.",
+    "deepExplanation": "세르식 지수(Sersic Index)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하 표면밝기 분포의 집중도를 나타내는 매개변수라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Sersic",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-rotation-curve",
+    "koName": "회전곡선",
+    "enName": "Rotation Curve",
+    "aliases": [
+      "rotation curve"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하 중심에서 거리별 공전 속도를 나타낸 곡선.",
+    "deepExplanation": "회전곡선(Rotation Curve)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하 중심에서 거리별 공전 속도를 나타낸 곡선라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Rotation",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-baryonic-tully-fisher",
+    "koName": "바리온 털리-피셔 관계",
+    "enName": "Baryonic Tully-Fisher Relation",
+    "aliases": [
+      "바리온털리-피셔관계",
+      "baryonic tully-fisher relation"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하의 바리온 질량과 회전 속도 사이의 경험적 관계.",
+    "deepExplanation": "바리온 털리-피셔 관계(Baryonic Tully-Fisher Relation)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하의 바리온 질량과 회전 속도 사이의 경험적 관계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Baryonic",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-fundamental-plane",
+    "koName": "기본평면",
+    "enName": "Fundamental Plane",
+    "aliases": [
+      "fundamental plane"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "타원은하의 크기, 표면밝기, 속도분산 사이의 관계.",
+    "deepExplanation": "기본평면(Fundamental Plane)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 타원은하의 크기, 표면밝기, 속도분산 사이의 관계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Fundamental",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-color-magnitude-diagram",
+    "koName": "색-등급도",
+    "enName": "Color-Magnitude Diagram",
+    "aliases": [
+      "color-magnitude diagram"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "별이나 은하의 색과 밝기를 함께 나타낸 도표.",
+    "deepExplanation": "색-등급도(Color-Magnitude Diagram)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 별이나 은하의 색과 밝기를 함께 나타낸 도표라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Color-Magnitude",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-red-sequence",
+    "koName": "적색계열",
+    "enName": "Red Sequence",
+    "aliases": [
+      "red sequence"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "별 형성이 약하고 붉은 은하들이 색-등급도에서 이루는 계열.",
+    "deepExplanation": "적색계열(Red Sequence)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 별 형성이 약하고 붉은 은하들이 색-등급도에서 이루는 계열라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Red",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-blue-cloud",
+    "koName": "청색구름",
+    "enName": "Blue Cloud",
+    "aliases": [
+      "blue cloud"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "별 형성이 활발한 푸른 은하들이 색-등급도에서 모이는 영역.",
+    "deepExplanation": "청색구름(Blue Cloud)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 별 형성이 활발한 푸른 은하들이 색-등급도에서 모이는 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Blue",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-green-valley",
+    "koName": "녹색계곡",
+    "enName": "Green Valley",
+    "aliases": [
+      "green valley"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "청색구름과 적색계열 사이의 전이 은하 영역.",
+    "deepExplanation": "녹색계곡(Green Valley)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 청색구름과 적색계열 사이의 전이 은하 영역라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Green",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-quenching",
+    "koName": "별 형성 억제",
+    "enName": "Quenching",
+    "aliases": [
+      "별형성억제",
+      "quenching"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하에서 새로운 별 형성이 약해지거나 멈추는 과정.",
+    "deepExplanation": "별 형성 억제(Quenching)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하에서 새로운 별 형성이 약해지거나 멈추는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Quenching",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-gas-accretion",
+    "koName": "가스 유입",
+    "enName": "Gas Accretion",
+    "aliases": [
+      "가스유입",
+      "gas accretion"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하가 주변 매질에서 새로운 가스를 받아들이는 과정.",
+    "deepExplanation": "가스 유입(Gas Accretion)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하가 주변 매질에서 새로운 가스를 받아들이는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Gas",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-cold-flow",
+    "koName": "차가운 흐름",
+    "enName": "Cold Flow",
+    "aliases": [
+      "차가운흐름",
+      "cold flow"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "차가운 가스가 필라멘트를 따라 은하로 유입되는 흐름.",
+    "deepExplanation": "차가운 흐름(Cold Flow)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 차가운 가스가 필라멘트를 따라 은하로 유입되는 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Cold",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-galactic-fountain",
+    "koName": "은하분수",
+    "enName": "Galactic Fountain",
+    "aliases": [
+      "galactic fountain"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "초신성으로 밀려난 가스가 다시 은하 원반으로 떨어지는 순환.",
+    "deepExplanation": "은하분수(Galactic Fountain)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 초신성으로 밀려난 가스가 다시 은하 원반으로 떨어지는 순환라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Galactic",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-outflow",
+    "koName": "유출류",
+    "enName": "Outflow",
+    "aliases": [
+      "outflow"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "별 형성이나 활동은하핵이 가스를 은하 밖으로 밀어내는 흐름.",
+    "deepExplanation": "유출류(Outflow)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 별 형성이나 활동은하핵이 가스를 은하 밖으로 밀어내는 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Outflow",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-inflow",
+    "koName": "유입류",
+    "enName": "Inflow",
+    "aliases": [
+      "inflow"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하나 중심부로 물질이 흘러 들어가는 흐름.",
+    "deepExplanation": "유입류(Inflow)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하나 중심부로 물질이 흘러 들어가는 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Inflow",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-molecular-line",
+    "koName": "분자선",
+    "enName": "Molecular Line",
+    "aliases": [
+      "molecular line"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "분자의 회전이나 진동 전이로 생기는 스펙트럼선.",
+    "deepExplanation": "분자선(Molecular Line)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 분자의 회전이나 진동 전이로 생기는 스펙트럼선라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Molecular",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-carbon-monoxide-line",
+    "koName": "일산화탄소선",
+    "enName": "Carbon Monoxide Line",
+    "aliases": [
+      "carbon monoxide line"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "분자수소를 추적하는 데 자주 쓰는 CO 분자 전파선.",
+    "deepExplanation": "일산화탄소선(Carbon Monoxide Line)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 분자수소를 추적하는 데 자주 쓰는 CO 분자 전파선라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Carbon",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-dust-extinction",
+    "koName": "먼지소광",
+    "enName": "Dust Extinction",
+    "aliases": [
+      "dust extinction"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "먼지가 별빛을 흡수하고 산란해 어둡게 만드는 효과.",
+    "deepExplanation": "먼지소광(Dust Extinction)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 먼지가 별빛을 흡수하고 산란해 어둡게 만드는 효과라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Dust",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-dust-reddening",
+    "koName": "먼지적색화",
+    "enName": "Dust Reddening",
+    "aliases": [
+      "dust reddening"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "먼지가 푸른빛을 더 많이 산란시켜 천체 색을 붉게 만드는 효과.",
+    "deepExplanation": "먼지적색화(Dust Reddening)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 먼지가 푸른빛을 더 많이 산란시켜 천체 색을 붉게 만드는 효과라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Dust",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-polycyclic-aromatic-hydrocarbon",
+    "koName": "다환방향족탄화수소",
+    "enName": "Polycyclic Aromatic Hydrocarbon",
+    "aliases": [
+      "polycyclic aromatic hydrocarbon"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "성간먼지와 적외선 방출에서 중요한 복잡한 탄소 분자.",
+    "deepExplanation": "다환방향족탄화수소(Polycyclic Aromatic Hydrocarbon)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 성간먼지와 적외선 방출에서 중요한 복잡한 탄소 분자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Polycyclic",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-cosmic-ray",
+    "koName": "우주선",
+    "enName": "Cosmic Ray",
+    "aliases": [
+      "cosmic ray"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "우주 공간에서 날아오는 고에너지 입자.",
+    "deepExplanation": "우주선(Cosmic Ray)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 우주 공간에서 날아오는 고에너지 입자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Cosmic",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-super-bubble",
+    "koName": "초거품",
+    "enName": "Superbubble",
+    "aliases": [
+      "superbubble"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "여러 초신성과 항성풍이 성간물질에 만든 거대한 공동.",
+    "deepExplanation": "초거품(Superbubble)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 여러 초신성과 항성풍이 성간물질에 만든 거대한 공동라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Superbubble",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-chimney",
+    "koName": "은하 굴뚝",
+    "enName": "Galactic Chimney",
+    "aliases": [
+      "은하굴뚝",
+      "galactic chimney"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "초거품이 원반을 뚫고 헤일로로 가스를 연결하는 통로.",
+    "deepExplanation": "은하 굴뚝(Galactic Chimney)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 초거품이 원반을 뚫고 헤일로로 가스를 연결하는 통로라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Galactic",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-h-alpha-map",
+    "koName": "H알파 지도",
+    "enName": "H-Alpha Map",
+    "aliases": [
+      "H알파지도",
+      "h-alpha map"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "전리수소 방출선을 이용해 별 형성 영역을 표시한 지도.",
+    "deepExplanation": "H알파 지도(H-Alpha Map)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 전리수소 방출선을 이용해 별 형성 영역을 표시한 지도라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "H-Alpha",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-metallicity-gradient",
+    "koName": "금속도 기울기",
+    "enName": "Metallicity Gradient",
+    "aliases": [
+      "금속도기울기",
+      "metallicity gradient"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하 안에서 위치에 따라 금속함량이 달라지는 경향.",
+    "deepExplanation": "금속도 기울기(Metallicity Gradient)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하 안에서 위치에 따라 금속함량이 달라지는 경향라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Metallicity",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-halo-stream",
+    "koName": "헤일로 흐름",
+    "enName": "Halo Stream",
+    "aliases": [
+      "헤일로흐름",
+      "halo stream"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하 헤일로에 남은 과거 병합 천체의 별 흐름.",
+    "deepExplanation": "헤일로 흐름(Halo Stream)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하 헤일로에 남은 과거 병합 천체의 별 흐름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Halo",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-stellar-stream",
+    "koName": "항성흐름",
+    "enName": "Stellar Stream",
+    "aliases": [
+      "stellar stream"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "조석력으로 찢긴 성단이나 왜소은하 별들이 만든 긴 구조.",
+    "deepExplanation": "항성흐름(Stellar Stream)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 조석력으로 찢긴 성단이나 왜소은하 별들이 만든 긴 구조라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Stellar",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-satellite-galaxy",
+    "koName": "위성은하",
+    "enName": "Satellite Galaxy",
+    "aliases": [
+      "satellite galaxy"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "더 큰 은하 주위를 도는 작은 은하.",
+    "deepExplanation": "위성은하(Satellite Galaxy)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 더 큰 은하 주위를 도는 작은 은하라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Satellite",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-tidal-dwarf-galaxy",
+    "koName": "조석왜소은하",
+    "enName": "Tidal Dwarf Galaxy",
+    "aliases": [
+      "tidal dwarf galaxy"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하 상호작용으로 끌려 나온 물질에서 형성된 왜소은하.",
+    "deepExplanation": "조석왜소은하(Tidal Dwarf Galaxy)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하 상호작용으로 끌려 나온 물질에서 형성된 왜소은하라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Tidal",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-brightest-cluster-galaxy",
+    "koName": "최휘은하단은하",
+    "enName": "Brightest Cluster Galaxy",
+    "aliases": [
+      "brightest cluster galaxy"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하단에서 가장 밝고 보통 중심부에 위치한 거대 은하.",
+    "deepExplanation": "최휘은하단은하(Brightest Cluster Galaxy)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하단에서 가장 밝고 보통 중심부에 위치한 거대 은하라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Brightest",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-cooling-flow",
+    "koName": "냉각흐름",
+    "enName": "Cooling Flow",
+    "aliases": [
+      "cooling flow"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "은하단 중심의 뜨거운 가스가 냉각되어 안쪽으로 흐르는 현상.",
+    "deepExplanation": "냉각흐름(Cooling Flow)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 은하단 중심의 뜨거운 가스가 냉각되어 안쪽으로 흐르는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Cooling",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-virgo-cluster",
+    "koName": "처녀자리 은하단",
+    "enName": "Virgo Cluster",
+    "aliases": [
+      "처녀자리은하단",
+      "virgo cluster"
+    ],
+    "category": "은하와 성간물질",
+    "shortDefinition": "국부은하군 근처에 있는 대표적인 가까운 은하단.",
+    "deepExplanation": "처녀자리 은하단(Virgo Cluster)는 은하와 성간물질에서 은하의 형태, 가스 순환, 별 형성 역사를 읽는 데 중요하다. 예: 국부은하군 근처에 있는 대표적인 가까운 은하단라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "galaxy",
+      "interstellar-medium",
+      "star-formation-rate"
+    ],
+    "tags": [
+      "은하와",
+      "Virgo",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-luminosity-distance",
+    "koName": "광도거리",
+    "enName": "Luminosity Distance",
+    "aliases": [
+      "luminosity distance"
+    ],
+    "category": "우주론",
+    "shortDefinition": "관측 밝기와 실제 광도를 연결해 정의한 우주론적 거리.",
+    "deepExplanation": "광도거리(Luminosity Distance)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 관측 밝기와 실제 광도를 연결해 정의한 우주론적 거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Luminosity",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-angular-diameter-distance",
+    "koName": "각지름거리",
+    "enName": "Angular Diameter Distance",
+    "aliases": [
+      "angular diameter distance"
+    ],
+    "category": "우주론",
+    "shortDefinition": "천체의 실제 크기와 보이는 각크기를 연결하는 거리.",
+    "deepExplanation": "각지름거리(Angular Diameter Distance)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 천체의 실제 크기와 보이는 각크기를 연결하는 거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Angular",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-distance-modulus",
+    "koName": "거리모듈러스",
+    "enName": "Distance Modulus",
+    "aliases": [
+      "distance modulus"
+    ],
+    "category": "우주론",
+    "shortDefinition": "겉보기등급과 절대등급 차이로 표현한 거리 척도.",
+    "deepExplanation": "거리모듈러스(Distance Modulus)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 겉보기등급과 절대등급 차이로 표현한 거리 척도라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Distance",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-cosmic-age",
+    "koName": "우주 나이",
+    "enName": "Cosmic Age",
+    "aliases": [
+      "우주나이",
+      "cosmic age"
+    ],
+    "category": "우주론",
+    "shortDefinition": "빅뱅 이후 현재까지 흐른 시간.",
+    "deepExplanation": "우주 나이(Cosmic Age)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 빅뱅 이후 현재까지 흐른 시간라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Cosmic",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-conformal-time",
+    "koName": "등각시간",
+    "enName": "Conformal Time",
+    "aliases": [
+      "conformal time"
+    ],
+    "category": "우주론",
+    "shortDefinition": "팽창하는 우주에서 빛의 경로를 단순하게 표현하기 위해 쓰는 시간 좌표.",
+    "deepExplanation": "등각시간(Conformal Time)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 팽창하는 우주에서 빛의 경로를 단순하게 표현하기 위해 쓰는 시간 좌표라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Conformal",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-particle-horizon",
+    "koName": "입자지평선",
+    "enName": "Particle Horizon",
+    "aliases": [
+      "particle horizon"
+    ],
+    "category": "우주론",
+    "shortDefinition": "빅뱅 이후 신호가 도달할 수 있었던 최대 거리.",
+    "deepExplanation": "입자지평선(Particle Horizon)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 빅뱅 이후 신호가 도달할 수 있었던 최대 거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Particle",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-event-horizon-cosmology",
+    "koName": "우주 사건지평선",
+    "enName": "Cosmic Event Horizon",
+    "aliases": [
+      "우주사건지평선",
+      "cosmic event horizon"
+    ],
+    "category": "우주론",
+    "shortDefinition": "현재 보낸 신호가 미래에도 도달할 수 없는 영역을 가르는 경계.",
+    "deepExplanation": "우주 사건지평선(Cosmic Event Horizon)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 현재 보낸 신호가 미래에도 도달할 수 없는 영역을 가르는 경계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Cosmic",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-last-scattering-surface",
+    "koName": "최종산란면",
+    "enName": "Last Scattering Surface",
+    "aliases": [
+      "last scattering surface"
+    ],
+    "category": "우주론",
+    "shortDefinition": "우주배경복사가 마지막으로 물질과 산란한 뒤 자유롭게 온 표면.",
+    "deepExplanation": "최종산란면(Last Scattering Surface)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 우주배경복사가 마지막으로 물질과 산란한 뒤 자유롭게 온 표면라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Last",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-sound-horizon",
+    "koName": "음향지평선",
+    "enName": "Sound Horizon",
+    "aliases": [
+      "sound horizon"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주 플라스마에서 음향파가 이동할 수 있었던 최대 거리.",
+    "deepExplanation": "음향지평선(Sound Horizon)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주 플라스마에서 음향파가 이동할 수 있었던 최대 거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Sound",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-recombination-redshift",
+    "koName": "재결합 적색편이",
+    "enName": "Recombination Redshift",
+    "aliases": [
+      "재결합적색편이",
+      "recombination redshift"
+    ],
+    "category": "우주론",
+    "shortDefinition": "재결합 시기의 우주 팽창 정도를 적색편이로 나타낸 값.",
+    "deepExplanation": "재결합 적색편이(Recombination Redshift)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 재결합 시기의 우주 팽창 정도를 적색편이로 나타낸 값라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Recombination",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-decoupling",
+    "koName": "탈결합",
+    "enName": "Decoupling",
+    "aliases": [
+      "decoupling"
+    ],
+    "category": "우주론",
+    "shortDefinition": "복사와 물질이 더 이상 강하게 상호작용하지 않고 따로 진화하기 시작한 과정.",
+    "deepExplanation": "탈결합(Decoupling)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 복사와 물질이 더 이상 강하게 상호작용하지 않고 따로 진화하기 시작한 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Decoupling",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-neutrino-background",
+    "koName": "우주 중성미자 배경",
+    "enName": "Cosmic Neutrino Background",
+    "aliases": [
+      "우주중성미자배경",
+      "cosmic neutrino background"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주에서 분리되어 지금까지 남아 있을 것으로 예측되는 중성미자 배경.",
+    "deepExplanation": "우주 중성미자 배경(Cosmic Neutrino Background)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주에서 분리되어 지금까지 남아 있을 것으로 예측되는 중성미자 배경라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Cosmic",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-effective-neutrino-number",
+    "koName": "유효 중성미자 수",
+    "enName": "Effective Neutrino Number",
+    "aliases": [
+      "유효중성미자수",
+      "effective neutrino number"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주의 상대론적 입자 성분을 나타내는 우주론 매개변수.",
+    "deepExplanation": "유효 중성미자 수(Effective Neutrino Number)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주의 상대론적 입자 성분을 나타내는 우주론 매개변수라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Effective",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-baryon-density",
+    "koName": "바리온 밀도",
+    "enName": "Baryon Density",
+    "aliases": [
+      "바리온밀도",
+      "baryon density"
+    ],
+    "category": "우주론",
+    "shortDefinition": "우주 안의 보통물질 평균 밀도.",
+    "deepExplanation": "바리온 밀도(Baryon Density)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 우주 안의 보통물질 평균 밀도라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Baryon",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-cold-dark-matter",
+    "koName": "차가운 암흑물질",
+    "enName": "Cold Dark Matter",
+    "aliases": [
+      "차가운암흑물질",
+      "cold dark matter"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주에서 느리게 움직였다고 가정되는 암흑물질 성분.",
+    "deepExplanation": "차가운 암흑물질(Cold Dark Matter)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주에서 느리게 움직였다고 가정되는 암흑물질 성분라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Cold",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-warm-dark-matter",
+    "koName": "따뜻한 암흑물질",
+    "enName": "Warm Dark Matter",
+    "aliases": [
+      "따뜻한암흑물질",
+      "warm dark matter"
+    ],
+    "category": "우주론",
+    "shortDefinition": "차가운 암흑물질보다 빠르게 움직여 작은 구조 형성을 억제할 수 있는 후보.",
+    "deepExplanation": "따뜻한 암흑물질(Warm Dark Matter)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 차가운 암흑물질보다 빠르게 움직여 작은 구조 형성을 억제할 수 있는 후보라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Warm",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-self-interacting-dark-matter",
+    "koName": "자기상호작용 암흑물질",
+    "enName": "Self-Interacting Dark Matter",
+    "aliases": [
+      "자기상호작용암흑물질",
+      "self-interacting dark matter"
+    ],
+    "category": "우주론",
+    "shortDefinition": "암흑물질 입자끼리 약한 비중력 상호작용을 한다는 가설.",
+    "deepExplanation": "자기상호작용 암흑물질(Self-Interacting Dark Matter)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 암흑물질 입자끼리 약한 비중력 상호작용을 한다는 가설라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Self-Interacting",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-axion",
+    "koName": "액시온",
+    "enName": "Axion",
+    "aliases": [
+      "axion"
+    ],
+    "category": "우주론",
+    "shortDefinition": "강한 상호작용 문제 해결에서 나온 가벼운 암흑물질 후보 입자.",
+    "deepExplanation": "액시온(Axion)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 강한 상호작용 문제 해결에서 나온 가벼운 암흑물질 후보 입자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Axion",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-wimp",
+    "koName": "윔프",
+    "enName": "WIMP",
+    "aliases": [
+      "wimp"
+    ],
+    "category": "우주론",
+    "shortDefinition": "약하게 상호작용하는 무거운 입자로 제안된 암흑물질 후보.",
+    "deepExplanation": "윔프(WIMP)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 약하게 상호작용하는 무거운 입자로 제안된 암흑물질 후보라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "WIMP",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-sterile-neutrino",
+    "koName": "무균 중성미자",
+    "enName": "Sterile Neutrino",
+    "aliases": [
+      "무균중성미자",
+      "sterile neutrino"
+    ],
+    "category": "우주론",
+    "shortDefinition": "표준 약한 상호작용을 하지 않는 가설적 중성미자.",
+    "deepExplanation": "무균 중성미자(Sterile Neutrino)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 표준 약한 상호작용을 하지 않는 가설적 중성미자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Sterile",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-primordial-black-hole",
+    "koName": "원시 블랙홀",
+    "enName": "Primordial Black Hole",
+    "aliases": [
+      "원시블랙홀",
+      "primordial black hole"
+    ],
+    "category": "우주론",
+    "shortDefinition": "별의 죽음이 아니라 초기 우주의 밀도 요동으로 생겼을 수 있는 블랙홀.",
+    "deepExplanation": "원시 블랙홀(Primordial Black Hole)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 별의 죽음이 아니라 초기 우주의 밀도 요동으로 생겼을 수 있는 블랙홀라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Primordial",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-cosmic-string",
+    "koName": "우주끈",
+    "enName": "Cosmic String",
+    "aliases": [
+      "cosmic string"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주 상전이에서 남았을 수 있는 1차원 위상 결함.",
+    "deepExplanation": "우주끈(Cosmic String)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주 상전이에서 남았을 수 있는 1차원 위상 결함라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Cosmic",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-domain-wall",
+    "koName": "도메인 벽",
+    "enName": "Domain Wall",
+    "aliases": [
+      "도메인벽",
+      "domain wall"
+    ],
+    "category": "우주론",
+    "shortDefinition": "서로 다른 진공 상태 영역을 가르는 2차원 위상 결함.",
+    "deepExplanation": "도메인 벽(Domain Wall)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 서로 다른 진공 상태 영역을 가르는 2차원 위상 결함라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Domain",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-monopole",
+    "koName": "자기 단극자",
+    "enName": "Magnetic Monopole",
+    "aliases": [
+      "자기단극자",
+      "magnetic monopole"
+    ],
+    "category": "우주론",
+    "shortDefinition": "북극이나 남극 하나만 가진 것으로 가정되는 입자.",
+    "deepExplanation": "자기 단극자(Magnetic Monopole)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 북극이나 남극 하나만 가진 것으로 가정되는 입자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Magnetic",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-anthropic-principle",
+    "koName": "인류 원리",
+    "enName": "Anthropic Principle",
+    "aliases": [
+      "인류원리",
+      "anthropic principle"
+    ],
+    "category": "우주론",
+    "shortDefinition": "관측 가능한 우주는 관측자가 존재할 조건과 무관하지 않다는 논의.",
+    "deepExplanation": "인류 원리(Anthropic Principle)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 관측 가능한 우주는 관측자가 존재할 조건과 무관하지 않다는 논의라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Anthropic",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-eternal-inflation",
+    "koName": "영원한 급팽창",
+    "enName": "Eternal Inflation",
+    "aliases": [
+      "영원한급팽창",
+      "eternal inflation"
+    ],
+    "category": "우주론",
+    "shortDefinition": "급팽창이 일부 영역에서 계속 이어질 수 있다는 이론적 시나리오.",
+    "deepExplanation": "영원한 급팽창(Eternal Inflation)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 급팽창이 일부 영역에서 계속 이어질 수 있다는 이론적 시나리오라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Eternal",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-slow-roll",
+    "koName": "느린 굴림",
+    "enName": "Slow Roll",
+    "aliases": [
+      "느린굴림",
+      "slow roll"
+    ],
+    "category": "우주론",
+    "shortDefinition": "급팽창 장이 퍼텐셜을 천천히 내려오며 팽창을 지속하는 조건.",
+    "deepExplanation": "느린 굴림(Slow Roll)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 급팽창 장이 퍼텐셜을 천천히 내려오며 팽창을 지속하는 조건라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Slow",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-inflaton",
+    "koName": "인플라톤",
+    "enName": "Inflaton",
+    "aliases": [
+      "inflaton"
+    ],
+    "category": "우주론",
+    "shortDefinition": "급팽창을 일으킨 것으로 가정되는 스칼라장.",
+    "deepExplanation": "인플라톤(Inflaton)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 급팽창을 일으킨 것으로 가정되는 스칼라장라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Inflaton",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-reheating",
+    "koName": "재가열",
+    "enName": "Reheating",
+    "aliases": [
+      "reheating"
+    ],
+    "category": "우주론",
+    "shortDefinition": "급팽창 뒤 인플라톤 에너지가 입자와 복사로 전환되는 과정.",
+    "deepExplanation": "재가열(Reheating)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 급팽창 뒤 인플라톤 에너지가 입자와 복사로 전환되는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Reheating",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-baryogenesis",
+    "koName": "바리온 생성",
+    "enName": "Baryogenesis",
+    "aliases": [
+      "바리온생성",
+      "baryogenesis"
+    ],
+    "category": "우주론",
+    "shortDefinition": "초기 우주에서 물질과 반물질 비대칭이 생긴 과정.",
+    "deepExplanation": "바리온 생성(Baryogenesis)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 초기 우주에서 물질과 반물질 비대칭이 생긴 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Baryogenesis",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-leptogenesis",
+    "koName": "렙톤 생성",
+    "enName": "Leptogenesis",
+    "aliases": [
+      "렙톤생성",
+      "leptogenesis"
+    ],
+    "category": "우주론",
+    "shortDefinition": "렙톤 비대칭이 생기고 바리온 비대칭으로 이어질 수 있는 과정.",
+    "deepExplanation": "렙톤 생성(Leptogenesis)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 렙톤 비대칭이 생기고 바리온 비대칭으로 이어질 수 있는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Leptogenesis",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-big-rip",
+    "koName": "빅 립",
+    "enName": "Big Rip",
+    "aliases": [
+      "빅립",
+      "big rip"
+    ],
+    "category": "우주론",
+    "shortDefinition": "암흑에너지가 극단적일 때 모든 구조가 찢어지는 미래 시나리오.",
+    "deepExplanation": "빅 립(Big Rip)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 암흑에너지가 극단적일 때 모든 구조가 찢어지는 미래 시나리오라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Big",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-heat-death",
+    "koName": "열적 죽음",
+    "enName": "Heat Death",
+    "aliases": [
+      "열적죽음",
+      "heat death"
+    ],
+    "category": "우주론",
+    "shortDefinition": "우주가 최대 엔트로피에 가까워져 사용 가능한 에너지가 사라지는 미래 시나리오.",
+    "deepExplanation": "열적 죽음(Heat Death)는 우주론에서 우주 팽창과 초기 우주의 관측량을 모형과 연결한다. 예: 우주가 최대 엔트로피에 가까워져 사용 가능한 에너지가 사라지는 미래 시나리오라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "lambda-cdm",
+      "cosmic-microwave-background",
+      "hubble-law"
+    ],
+    "tags": [
+      "우주론",
+      "Heat",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-aperture",
+    "koName": "구경",
+    "enName": "Aperture",
+    "aliases": [
+      "aperture"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "망원경이나 렌즈가 빛을 모으는 유효 지름.",
+    "deepExplanation": "구경(Aperture)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 망원경이나 렌즈가 빛을 모으는 유효 지름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Aperture",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-focal-length",
+    "koName": "초점거리",
+    "enName": "Focal Length",
+    "aliases": [
+      "focal length"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "광학계가 빛을 초점에 모으는 거리.",
+    "deepExplanation": "초점거리(Focal Length)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 광학계가 빛을 초점에 모으는 거리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Focal",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-focal-ratio",
+    "koName": "초점비",
+    "enName": "Focal Ratio",
+    "aliases": [
+      "focal ratio"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "초점거리를 구경으로 나눈 값으로 광학계의 밝기와 시야 특성을 나타낸다.",
+    "deepExplanation": "초점비(Focal Ratio)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 초점거리를 구경으로 나눈 값으로 광학계의 밝기와 시야 특성을 나타낸다라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Focal",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-plate-scale",
+    "koName": "판척도",
+    "enName": "Plate Scale",
+    "aliases": [
+      "plate scale"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "검출기 위 거리와 하늘의 각거리 사이의 변환 비율.",
+    "deepExplanation": "판척도(Plate Scale)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 검출기 위 거리와 하늘의 각거리 사이의 변환 비율라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Plate",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-field-of-view",
+    "koName": "시야각",
+    "enName": "Field of View",
+    "aliases": [
+      "field of view"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "한 번에 관측할 수 있는 하늘 영역의 크기.",
+    "deepExplanation": "시야각(Field of View)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 한 번에 관측할 수 있는 하늘 영역의 크기라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Field",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-dithering",
+    "koName": "디더링",
+    "enName": "Dithering",
+    "aliases": [
+      "dithering"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "여러 노출 사이에 망원경 위치를 조금씩 바꾸어 결함과 잡음을 줄이는 기법.",
+    "deepExplanation": "디더링(Dithering)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 여러 노출 사이에 망원경 위치를 조금씩 바꾸어 결함과 잡음을 줄이는 기법라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Dithering",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-stacking",
+    "koName": "영상합성",
+    "enName": "Stacking",
+    "aliases": [
+      "stacking"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "여러 관측 영상을 합쳐 신호대잡음비를 높이는 처리.",
+    "deepExplanation": "영상합성(Stacking)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 여러 관측 영상을 합쳐 신호대잡음비를 높이는 처리라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Stacking",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-deconvolution",
+    "koName": "역합성",
+    "enName": "Deconvolution",
+    "aliases": [
+      "deconvolution"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "점확산함수의 영향을 줄여 흐려진 이미지를 복원하는 기법.",
+    "deepExplanation": "역합성(Deconvolution)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 점확산함수의 영향을 줄여 흐려진 이미지를 복원하는 기법라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Deconvolution",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-aperture-photometry",
+    "koName": "구경측광",
+    "enName": "Aperture Photometry",
+    "aliases": [
+      "aperture photometry"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "정해진 원형 영역 안의 빛을 합산해 천체 밝기를 재는 방법.",
+    "deepExplanation": "구경측광(Aperture Photometry)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 정해진 원형 영역 안의 빛을 합산해 천체 밝기를 재는 방법라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Aperture",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-psf-photometry",
+    "koName": "PSF 측광",
+    "enName": "PSF Photometry",
+    "aliases": [
+      "PSF측광",
+      "psf photometry"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "점확산함수 모형을 맞춰 붐비는 별밭에서 밝기를 재는 방법.",
+    "deepExplanation": "PSF 측광(PSF Photometry)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 점확산함수 모형을 맞춰 붐비는 별밭에서 밝기를 재는 방법라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "PSF",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-spectroscopy-slit",
+    "koName": "분광 슬릿",
+    "enName": "Spectroscopy Slit",
+    "aliases": [
+      "분광슬릿",
+      "spectroscopy slit"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "분광기에서 특정 하늘 영역의 빛만 통과시키는 좁은 틈.",
+    "deepExplanation": "분광 슬릿(Spectroscopy Slit)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 분광기에서 특정 하늘 영역의 빛만 통과시키는 좁은 틈라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Spectroscopy",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-echelle-spectrograph",
+    "koName": "에셸 분광기",
+    "enName": "Echelle Spectrograph",
+    "aliases": [
+      "에셸분광기",
+      "echelle spectrograph"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "넓은 파장 범위를 높은 분해능으로 나누어 기록하는 분광기.",
+    "deepExplanation": "에셸 분광기(Echelle Spectrograph)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 넓은 파장 범위를 높은 분해능으로 나누어 기록하는 분광기라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Echelle",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-grism",
+    "koName": "그리즘",
+    "enName": "Grism",
+    "aliases": [
+      "grism"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "프리즘과 회절격자의 기능을 결합한 분광 소자.",
+    "deepExplanation": "그리즘(Grism)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 프리즘과 회절격자의 기능을 결합한 분광 소자라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Grism",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-integral-field-unit",
+    "koName": "적분장 장치",
+    "enName": "Integral Field Unit",
+    "aliases": [
+      "적분장장치",
+      "integral field unit"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "2차원 하늘 영역의 각 지점에서 스펙트럼을 얻는 장치.",
+    "deepExplanation": "적분장 장치(Integral Field Unit)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 2차원 하늘 영역의 각 지점에서 스펙트럼을 얻는 장치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Integral",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-adaptive-optics-guide-star",
+    "koName": "적응광학 기준별",
+    "enName": "Adaptive Optics Guide Star",
+    "aliases": [
+      "적응광학기준별",
+      "adaptive optics guide star"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "대기 흔들림을 측정하기 위해 기준으로 삼는 별.",
+    "deepExplanation": "적응광학 기준별(Adaptive Optics Guide Star)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 대기 흔들림을 측정하기 위해 기준으로 삼는 별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Adaptive",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-laser-guide-star",
+    "koName": "레이저 기준별",
+    "enName": "Laser Guide Star",
+    "aliases": [
+      "레이저기준별",
+      "laser guide star"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "레이저로 대기 상층을 빛나게 해 만든 인공 기준별.",
+    "deepExplanation": "레이저 기준별(Laser Guide Star)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 레이저로 대기 상층을 빛나게 해 만든 인공 기준별라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Laser",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-wavefront-sensor",
+    "koName": "파면센서",
+    "enName": "Wavefront Sensor",
+    "aliases": [
+      "wavefront sensor"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "대기와 광학계가 만든 빛의 파면 왜곡을 측정하는 장치.",
+    "deepExplanation": "파면센서(Wavefront Sensor)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 대기와 광학계가 만든 빛의 파면 왜곡을 측정하는 장치라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Wavefront",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-seeing-disk",
+    "koName": "시상원반",
+    "enName": "Seeing Disk",
+    "aliases": [
+      "seeing disk"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "대기 흔들림 때문에 점광원이 이미지에서 퍼져 보이는 원반.",
+    "deepExplanation": "시상원반(Seeing Disk)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 대기 흔들림 때문에 점광원이 이미지에서 퍼져 보이는 원반라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Seeing",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-airmass",
+    "koName": "대기질량",
+    "enName": "Airmass",
+    "aliases": [
+      "airmass"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "천체 빛이 통과하는 대기 경로 길이를 천정 방향과 비교한 값.",
+    "deepExplanation": "대기질량(Airmass)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 천체 빛이 통과하는 대기 경로 길이를 천정 방향과 비교한 값라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Airmass",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-extinction-coefficient",
+    "koName": "소광계수",
+    "enName": "Extinction Coefficient",
+    "aliases": [
+      "extinction coefficient"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "대기가 빛을 약하게 만드는 정도를 나타내는 보정 계수.",
+    "deepExplanation": "소광계수(Extinction Coefficient)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 대기가 빛을 약하게 만드는 정도를 나타내는 보정 계수라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Extinction",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-sky-background",
+    "koName": "하늘배경",
+    "enName": "Sky Background",
+    "aliases": [
+      "sky background"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "천체가 없는 하늘 자체에서 오는 밝기 신호.",
+    "deepExplanation": "하늘배경(Sky Background)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 천체가 없는 하늘 자체에서 오는 밝기 신호라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Sky",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-light-pollution",
+    "koName": "광공해",
+    "enName": "Light Pollution",
+    "aliases": [
+      "light pollution"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "인공조명이 밤하늘 배경을 밝게 만들어 관측을 방해하는 현상.",
+    "deepExplanation": "광공해(Light Pollution)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 인공조명이 밤하늘 배경을 밝게 만들어 관측을 방해하는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Light",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-photometric-system",
+    "koName": "측광계",
+    "enName": "Photometric System",
+    "aliases": [
+      "photometric system"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "필터와 영점 정의로 이루어진 밝기 측정 체계.",
+    "deepExplanation": "측광계(Photometric System)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 필터와 영점 정의로 이루어진 밝기 측정 체계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Photometric",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-johnson-cousins-system",
+    "koName": "존슨-커즌스 측광계",
+    "enName": "Johnson-Cousins System",
+    "aliases": [
+      "존슨-커즌스측광계",
+      "johnson-cousins system"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "UBVRI 필터를 중심으로 한 전통적인 광학 측광계.",
+    "deepExplanation": "존슨-커즌스 측광계(Johnson-Cousins System)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: UBVRI 필터를 중심으로 한 전통적인 광학 측광계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Johnson-Cousins",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-sdss-filters",
+    "koName": "SDSS 필터",
+    "enName": "SDSS Filters",
+    "aliases": [
+      "SDSS필터",
+      "sdss filters"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "슬론 디지털 전천탐사에서 사용한 ugriz 광학 필터 체계.",
+    "deepExplanation": "SDSS 필터(SDSS Filters)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 슬론 디지털 전천탐사에서 사용한 ugriz 광학 필터 체계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "SDSS",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-gaia-mission",
+    "koName": "가이아 임무",
+    "enName": "Gaia Mission",
+    "aliases": [
+      "가이아임무",
+      "gaia mission"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "별 위치, 시차, 고유운동을 초정밀로 측정하는 ESA 우주망원경 임무.",
+    "deepExplanation": "가이아 임무(Gaia Mission)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 별 위치, 시차, 고유운동을 초정밀로 측정하는 ESA 우주망원경 임무라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Gaia",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-jwst",
+    "koName": "제임스웹 우주망원경",
+    "enName": "James Webb Space Telescope",
+    "aliases": [
+      "제임스웹우주망원경",
+      "james webb space telescope"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "적외선으로 초기 은하와 별 탄생 영역, 외계행성을 관측하는 우주망원경.",
+    "deepExplanation": "제임스웹 우주망원경(James Webb Space Telescope)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 적외선으로 초기 은하와 별 탄생 영역, 외계행성을 관측하는 우주망원경라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "James",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-hubble-space-telescope",
+    "koName": "허블 우주망원경",
+    "enName": "Hubble Space Telescope",
+    "aliases": [
+      "허블우주망원경",
+      "hubble space telescope"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "가시광과 자외선 중심의 대표적인 우주망원경.",
+    "deepExplanation": "허블 우주망원경(Hubble Space Telescope)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 가시광과 자외선 중심의 대표적인 우주망원경라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Hubble",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-chandra",
+    "koName": "찬드라 X선 관측선",
+    "enName": "Chandra X-ray Observatory",
+    "aliases": [
+      "찬드라X선관측선",
+      "chandra x-ray observatory"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "고에너지 우주를 높은 해상도의 X선으로 관측하는 우주망원경.",
+    "deepExplanation": "찬드라 X선 관측선(Chandra X-ray Observatory)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 고에너지 우주를 높은 해상도의 X선으로 관측하는 우주망원경라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Chandra",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-alma",
+    "koName": "알마",
+    "enName": "ALMA",
+    "aliases": [
+      "alma"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "밀리미터와 서브밀리미터 전파를 관측하는 대형 간섭계.",
+    "deepExplanation": "알마(ALMA)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 밀리미터와 서브밀리미터 전파를 관측하는 대형 간섭계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "ALMA",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-event-horizon-telescope",
+    "koName": "사건의지평선망원경",
+    "enName": "Event Horizon Telescope",
+    "aliases": [
+      "event horizon telescope"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "지구 규모 전파간섭계로 블랙홀 그림자를 관측하는 배열.",
+    "deepExplanation": "사건의지평선망원경(Event Horizon Telescope)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 지구 규모 전파간섭계로 블랙홀 그림자를 관측하는 배열라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Event",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-rubin-observatory",
+    "koName": "베라 루빈 천문대",
+    "enName": "Vera Rubin Observatory",
+    "aliases": [
+      "베라루빈천문대",
+      "vera rubin observatory"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "넓은 하늘을 반복 관측해 시간영역 천문학을 이끌 지상 천문대.",
+    "deepExplanation": "베라 루빈 천문대(Vera Rubin Observatory)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 넓은 하늘을 반복 관측해 시간영역 천문학을 이끌 지상 천문대라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Vera",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-roman-space-telescope",
+    "koName": "로먼 우주망원경",
+    "enName": "Roman Space Telescope",
+    "aliases": [
+      "로먼우주망원경",
+      "roman space telescope"
+    ],
+    "category": "관측천문학",
+    "shortDefinition": "넓은 적외선 시야로 암흑에너지와 외계행성 연구를 목표로 하는 우주망원경.",
+    "deepExplanation": "로먼 우주망원경(Roman Space Telescope)는 관측천문학에서 망원경과 검출기가 만든 자료를 신뢰할 수 있는 물리량으로 바꾼다. 예: 넓은 적외선 시야로 암흑에너지와 외계행성 연구를 목표로 하는 우주망원경라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "spectroscopy",
+      "photometry",
+      "sky-survey"
+    ],
+    "tags": [
+      "관측천문학",
+      "Roman",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-two-body-problem",
+    "koName": "이체문제",
+    "enName": "Two-Body Problem",
+    "aliases": [
+      "two-body problem"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "두 물체가 중력으로 서로 운동하는 문제.",
+    "deepExplanation": "이체문제(Two-Body Problem)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 두 물체가 중력으로 서로 운동하는 문제라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Two-Body",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-three-body-problem",
+    "koName": "삼체문제",
+    "enName": "Three-Body Problem",
+    "aliases": [
+      "three-body problem"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "세 물체가 중력으로 상호작용해 일반 해가 복잡해지는 문제.",
+    "deepExplanation": "삼체문제(Three-Body Problem)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 세 물체가 중력으로 상호작용해 일반 해가 복잡해지는 문제라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Three-Body",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-n-body-simulation",
+    "koName": "N체 시뮬레이션",
+    "enName": "N-Body Simulation",
+    "aliases": [
+      "N체시뮬레이션",
+      "n-body simulation"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "많은 입자의 중력 상호작용을 수치적으로 계산하는 방법.",
+    "deepExplanation": "N체 시뮬레이션(N-Body Simulation)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 많은 입자의 중력 상호작용을 수치적으로 계산하는 방법라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "N-Body",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-lagrangian-mechanics",
+    "koName": "라그랑주 역학",
+    "enName": "Lagrangian Mechanics",
+    "aliases": [
+      "라그랑주역학",
+      "lagrangian mechanics"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "작용 원리와 일반화 좌표로 운동을 기술하는 역학 형식.",
+    "deepExplanation": "라그랑주 역학(Lagrangian Mechanics)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 작용 원리와 일반화 좌표로 운동을 기술하는 역학 형식라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Lagrangian",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-hamiltonian-mechanics",
+    "koName": "해밀턴 역학",
+    "enName": "Hamiltonian Mechanics",
+    "aliases": [
+      "해밀턴역학",
+      "hamiltonian mechanics"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "에너지 함수와 위상공간을 이용해 운동을 기술하는 역학 형식.",
+    "deepExplanation": "해밀턴 역학(Hamiltonian Mechanics)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 에너지 함수와 위상공간을 이용해 운동을 기술하는 역학 형식라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Hamiltonian",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-poisson-equation",
+    "koName": "푸아송 방정식",
+    "enName": "Poisson Equation",
+    "aliases": [
+      "푸아송방정식",
+      "poisson equation"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "질량 밀도와 중력 퍼텐셜 사이의 관계를 주는 방정식.",
+    "deepExplanation": "푸아송 방정식(Poisson Equation)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 질량 밀도와 중력 퍼텐셜 사이의 관계를 주는 방정식라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Poisson",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-virial-radius",
+    "koName": "비리얼 반지름",
+    "enName": "Virial Radius",
+    "aliases": [
+      "비리얼반지름",
+      "virial radius"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "중력계가 대략 동역학적 평형에 이른 영역의 대표 반지름.",
+    "deepExplanation": "비리얼 반지름(Virial Radius)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 중력계가 대략 동역학적 평형에 이른 영역의 대표 반지름라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Virial",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-free-free-emission",
+    "koName": "자유-자유 방출",
+    "enName": "Free-Free Emission",
+    "aliases": [
+      "자유-자유방출",
+      "free-free emission"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "전자가 이온 근처를 지나며 감속되어 내는 연속 복사.",
+    "deepExplanation": "자유-자유 방출(Free-Free Emission)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 전자가 이온 근처를 지나며 감속되어 내는 연속 복사라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Free-Free",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-bound-free-transition",
+    "koName": "결합-자유 전이",
+    "enName": "Bound-Free Transition",
+    "aliases": [
+      "결합-자유전이",
+      "bound-free transition"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "원자에 묶인 전자가 광자와 상호작용해 이온화되거나 재결합하는 전이.",
+    "deepExplanation": "결합-자유 전이(Bound-Free Transition)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 원자에 묶인 전자가 광자와 상호작용해 이온화되거나 재결합하는 전이라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Bound-Free",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-line-broadening",
+    "koName": "선폭넓어짐",
+    "enName": "Line Broadening",
+    "aliases": [
+      "line broadening"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "스펙트럼선이 여러 물리 효과 때문에 넓어지는 현상.",
+    "deepExplanation": "선폭넓어짐(Line Broadening)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 스펙트럼선이 여러 물리 효과 때문에 넓어지는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Line",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-thermal-broadening",
+    "koName": "열적 선폭넓어짐",
+    "enName": "Thermal Broadening",
+    "aliases": [
+      "열적선폭넓어짐",
+      "thermal broadening"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "입자의 열운동 속도 분포 때문에 스펙트럼선이 넓어지는 현상.",
+    "deepExplanation": "열적 선폭넓어짐(Thermal Broadening)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 입자의 열운동 속도 분포 때문에 스펙트럼선이 넓어지는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Thermal",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-pressure-broadening",
+    "koName": "압력 선폭넓어짐",
+    "enName": "Pressure Broadening",
+    "aliases": [
+      "압력선폭넓어짐",
+      "pressure broadening"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "입자 충돌이 원자 에너지 준위를 교란해 스펙트럼선이 넓어지는 현상.",
+    "deepExplanation": "압력 선폭넓어짐(Pressure Broadening)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 입자 충돌이 원자 에너지 준위를 교란해 스펙트럼선이 넓어지는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Pressure",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-zeeman-effect",
+    "koName": "제만 효과",
+    "enName": "Zeeman Effect",
+    "aliases": [
+      "제만효과",
+      "zeeman effect"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "자기장 속에서 스펙트럼선이 갈라지는 현상.",
+    "deepExplanation": "제만 효과(Zeeman Effect)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 자기장 속에서 스펙트럼선이 갈라지는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Zeeman",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-stark-effect",
+    "koName": "슈타르크 효과",
+    "enName": "Stark Effect",
+    "aliases": [
+      "슈타르크효과",
+      "stark effect"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "전기장 속에서 스펙트럼선이 갈라지거나 이동하는 현상.",
+    "deepExplanation": "슈타르크 효과(Stark Effect)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 전기장 속에서 스펙트럼선이 갈라지거나 이동하는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Stark",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-faraday-rotation",
+    "koName": "패러데이 회전",
+    "enName": "Faraday Rotation",
+    "aliases": [
+      "패러데이회전",
+      "faraday rotation"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "자기화된 플라스마를 지나는 편광면이 회전하는 현상.",
+    "deepExplanation": "패러데이 회전(Faraday Rotation)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 자기화된 플라스마를 지나는 편광면이 회전하는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Faraday",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-polarization",
+    "koName": "편광",
+    "enName": "Polarization",
+    "aliases": [
+      "polarization"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "빛의 전기장 진동 방향이 특정한 질서를 갖는 상태.",
+    "deepExplanation": "편광(Polarization)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 빛의 전기장 진동 방향이 특정한 질서를 갖는 상태라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Polarization",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-scattering",
+    "koName": "산란",
+    "enName": "Scattering",
+    "aliases": [
+      "scattering"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "빛이나 입자가 물질과 상호작용해 진행 방향을 바꾸는 과정.",
+    "deepExplanation": "산란(Scattering)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 빛이나 입자가 물질과 상호작용해 진행 방향을 바꾸는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Scattering",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-rayleigh-scattering",
+    "koName": "레일리 산란",
+    "enName": "Rayleigh Scattering",
+    "aliases": [
+      "레일리산란",
+      "rayleigh scattering"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "파장보다 작은 입자가 짧은 파장 빛을 더 강하게 산란하는 현상.",
+    "deepExplanation": "레일리 산란(Rayleigh Scattering)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 파장보다 작은 입자가 짧은 파장 빛을 더 강하게 산란하는 현상라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Rayleigh",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-mie-scattering",
+    "koName": "미 산란",
+    "enName": "Mie Scattering",
+    "aliases": [
+      "미산란",
+      "mie scattering"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "파장과 비슷한 크기의 입자에 의한 빛 산란.",
+    "deepExplanation": "미 산란(Mie Scattering)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 파장과 비슷한 크기의 입자에 의한 빛 산란라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Mie",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-photoionization",
+    "koName": "광이온화",
+    "enName": "Photoionization",
+    "aliases": [
+      "photoionization"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "광자가 원자나 이온에서 전자를 떼어내는 과정.",
+    "deepExplanation": "광이온화(Photoionization)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 광자가 원자나 이온에서 전자를 떼어내는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Photoionization",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-collisional-ionization",
+    "koName": "충돌이온화",
+    "enName": "Collisional Ionization",
+    "aliases": [
+      "collisional ionization"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "입자 충돌로 원자나 이온에서 전자가 떨어져 나가는 과정.",
+    "deepExplanation": "충돌이온화(Collisional Ionization)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 입자 충돌로 원자나 이온에서 전자가 떨어져 나가는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Collisional",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-cooling-function",
+    "koName": "냉각함수",
+    "enName": "Cooling Function",
+    "aliases": [
+      "cooling function"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "가스가 온도와 조성에 따라 에너지를 잃는 효율을 나타내는 함수.",
+    "deepExplanation": "냉각함수(Cooling Function)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 가스가 온도와 조성에 따라 에너지를 잃는 효율을 나타내는 함수라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Cooling",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-cooling-time",
+    "koName": "냉각시간",
+    "enName": "Cooling Time",
+    "aliases": [
+      "cooling time"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "뜨거운 가스가 복사로 에너지를 잃어 식는 데 걸리는 시간.",
+    "deepExplanation": "냉각시간(Cooling Time)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 뜨거운 가스가 복사로 에너지를 잃어 식는 데 걸리는 시간라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Cooling",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-plasma-beta",
+    "koName": "플라스마 베타",
+    "enName": "Plasma Beta",
+    "aliases": [
+      "플라스마베타",
+      "plasma beta"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "가스압과 자기압의 비율.",
+    "deepExplanation": "플라스마 베타(Plasma Beta)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 가스압과 자기압의 비율라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Plasma",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-alfven-wave",
+    "koName": "알fvén파",
+    "enName": "Alfven Wave",
+    "aliases": [
+      "alfven wave"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "자기장을 따라 전파되는 자기유체역학 파동.",
+    "deepExplanation": "알fvén파(Alfven Wave)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 자기장을 따라 전파되는 자기유체역학 파동라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Alfven",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-magnetic-reconnection",
+    "koName": "자기재결합",
+    "enName": "Magnetic Reconnection",
+    "aliases": [
+      "magnetic reconnection"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "자기장 선 구조가 바뀌며 자기 에너지가 열과 입자 에너지로 전환되는 과정.",
+    "deepExplanation": "자기재결합(Magnetic Reconnection)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 자기장 선 구조가 바뀌며 자기 에너지가 열과 입자 에너지로 전환되는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Magnetic",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-dynamo-effect",
+    "koName": "다이너모 효과",
+    "enName": "Dynamo Effect",
+    "aliases": [
+      "다이너모효과",
+      "dynamo effect"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "회전하고 대류하는 전도성 유체가 자기장을 증폭하는 과정.",
+    "deepExplanation": "다이너모 효과(Dynamo Effect)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 회전하고 대류하는 전도성 유체가 자기장을 증폭하는 과정라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Dynamo",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-equation-of-state",
+    "koName": "상태방정식",
+    "enName": "Equation of State",
+    "aliases": [
+      "equation of state"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "압력, 밀도, 온도 같은 물리량 사이의 관계.",
+    "deepExplanation": "상태방정식(Equation of State)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 압력, 밀도, 온도 같은 물리량 사이의 관계라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Equation",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-polytrope",
+    "koName": "폴리트로프",
+    "enName": "Polytrope",
+    "aliases": [
+      "polytrope"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "압력과 밀도 사이를 거듭제곱 관계로 근사한 별 구조 모형.",
+    "deepExplanation": "폴리트로프(Polytrope)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 압력과 밀도 사이를 거듭제곱 관계로 근사한 별 구조 모형라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Polytrope",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-lane-emden-equation",
+    "koName": "레인-엠덴 방정식",
+    "enName": "Lane-Emden Equation",
+    "aliases": [
+      "레인-엠덴방정식",
+      "lane-emden equation"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "폴리트로프 구의 밀도 구조를 구하는 미분방정식.",
+    "deepExplanation": "레인-엠덴 방정식(Lane-Emden Equation)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 폴리트로프 구의 밀도 구조를 구하는 미분방정식라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Lane-Emden",
+      "고급"
+    ],
+    "difficulty": "고급"
+  },
+  {
+    "id": "more-gravitational-potential",
+    "koName": "중력 퍼텐셜",
+    "enName": "Gravitational Potential",
+    "aliases": [
+      "중력퍼텐셜",
+      "gravitational potential"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "중력장에서 단위 질량이 가지는 위치 에너지.",
+    "deepExplanation": "중력 퍼텐셜(Gravitational Potential)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 중력장에서 단위 질량이 가지는 위치 에너지라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Gravitational",
+      "심화"
+    ],
+    "difficulty": "심화"
+  },
+  {
+    "id": "more-tidal-force",
+    "koName": "조석력",
+    "enName": "Tidal Force",
+    "aliases": [
+      "tidal force"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "중력장이 위치에 따라 달라져 천체를 늘이거나 압축하는 힘.",
+    "deepExplanation": "조석력(Tidal Force)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 중력장이 위치에 따라 달라져 천체를 늘이거나 압축하는 힘라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Tidal",
+      "중급"
+    ],
+    "difficulty": "중급"
+  },
+  {
+    "id": "more-schwarzschild-metric",
+    "koName": "슈바르츠실트 계량",
+    "enName": "Schwarzschild Metric",
+    "aliases": [
+      "슈바르츠실트계량",
+      "schwarzschild metric"
+    ],
+    "category": "천체물리 기본 개념",
+    "shortDefinition": "비회전 구대칭 질량 주변 시공간을 기술하는 일반상대론 해.",
+    "deepExplanation": "슈바르츠실트 계량(Schwarzschild Metric)는 천체물리 기본 개념에서 여러 천체 현상 뒤에 공통으로 깔린 물리 과정을 표현한다. 예: 비회전 구대칭 질량 주변 시공간을 기술하는 일반상대론 해라는 특징 때문에 관측 결과를 해석하거나 이론 모형의 가정을 점검할 때 함께 확인한다.",
+    "relatedTermIds": [
+      "gravity",
+      "plasma",
+      "blackbody-radiation"
+    ],
+    "tags": [
+      "천체물리",
+      "Schwarzschild",
+      "고급"
+    ],
+    "difficulty": "고급"
+  }
+]

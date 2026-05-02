@@ -1,0 +1,290 @@
+{
+  "inputs": {
+    "node_modules/react/cjs/react.production.js": {
+      "bytes": 17217,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/react/index.js": {
+      "bytes": 186,
+      "imports": [
+        {
+          "path": "node_modules/react/cjs/react.production.js",
+          "kind": "require-call",
+          "original": "./cjs/react.production.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/scheduler/cjs/scheduler.production.js": {
+      "bytes": 10181,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/scheduler/index.js": {
+      "bytes": 194,
+      "imports": [
+        {
+          "path": "node_modules/scheduler/cjs/scheduler.production.js",
+          "kind": "require-call",
+          "original": "./cjs/scheduler.production.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/react-dom/cjs/react-dom.production.js": {
+      "bytes": 6655,
+      "imports": [
+        {
+          "path": "node_modules/react/index.js",
+          "kind": "require-call",
+          "original": "react"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/react-dom/index.js": {
+      "bytes": 1359,
+      "imports": [
+        {
+          "path": "node_modules/react-dom/cjs/react-dom.production.js",
+          "kind": "require-call",
+          "original": "./cjs/react-dom.production.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/react-dom/cjs/react-dom-client.production.js": {
+      "bytes": 536016,
+      "imports": [
+        {
+          "path": "node_modules/scheduler/index.js",
+          "kind": "require-call",
+          "original": "scheduler"
+        },
+        {
+          "path": "node_modules/react/index.js",
+          "kind": "require-call",
+          "original": "react"
+        },
+        {
+          "path": "node_modules/react-dom/index.js",
+          "kind": "require-call",
+          "original": "react-dom"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/react-dom/client.js": {
+      "bytes": 1373,
+      "imports": [
+        {
+          "path": "node_modules/react-dom/cjs/react-dom-client.production.js",
+          "kind": "require-call",
+          "original": "./cjs/react-dom-client.production.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    "src/data/terms.json": {
+      "bytes": 68381,
+      "imports": []
+    },
+    "src/data/additionalTerms.json": {
+      "bytes": 172996,
+      "imports": []
+    },
+    "src/data/additionalTerms2.json": {
+      "bytes": 173909,
+      "imports": []
+    },
+    "src/data/categories.ts": {
+      "bytes": 232,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/data/visuals.ts": {
+      "bytes": 14845,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/react/cjs/react-jsx-runtime.production.js": {
+      "bytes": 976,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/react/jsx-runtime.js": {
+      "bytes": 210,
+      "imports": [
+        {
+          "path": "node_modules/react/cjs/react-jsx-runtime.production.js",
+          "kind": "require-call",
+          "original": "./cjs/react-jsx-runtime.production.js"
+        }
+      ],
+      "format": "cjs"
+    },
+    "src/App.tsx": {
+      "bytes": 10345,
+      "imports": [
+        {
+          "path": "node_modules/react/index.js",
+          "kind": "import-statement",
+          "original": "react"
+        },
+        {
+          "path": "src/data/terms.json",
+          "kind": "import-statement",
+          "original": "./data/terms.json"
+        },
+        {
+          "path": "src/data/additionalTerms.json",
+          "kind": "import-statement",
+          "original": "./data/additionalTerms.json"
+        },
+        {
+          "path": "src/data/additionalTerms2.json",
+          "kind": "import-statement",
+          "original": "./data/additionalTerms2.json"
+        },
+        {
+          "path": "src/data/categories.ts",
+          "kind": "import-statement",
+          "original": "./data/categories"
+        },
+        {
+          "path": "src/data/visuals.ts",
+          "kind": "import-statement",
+          "original": "./data/visuals"
+        },
+        {
+          "path": "node_modules/react/jsx-runtime.js",
+          "kind": "import-statement",
+          "original": "react/jsx-runtime"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/styles.css": {
+      "bytes": 11183,
+      "imports": []
+    },
+    "src/main.tsx": {
+      "bytes": 235,
+      "imports": [
+        {
+          "path": "node_modules/react/index.js",
+          "kind": "import-statement",
+          "original": "react"
+        },
+        {
+          "path": "node_modules/react-dom/client.js",
+          "kind": "import-statement",
+          "original": "react-dom/client"
+        },
+        {
+          "path": "src/App.tsx",
+          "kind": "import-statement",
+          "original": "./App"
+        },
+        {
+          "path": "src/styles.css",
+          "kind": "import-statement",
+          "original": "./styles.css"
+        },
+        {
+          "path": "node_modules/react/jsx-runtime.js",
+          "kind": "import-statement",
+          "original": "react/jsx-runtime"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "dist/assets/app.js.map": {
+      "imports": [],
+      "exports": [],
+      "inputs": {},
+      "bytes": 1692342
+    },
+    "dist/assets/app.js": {
+      "imports": [],
+      "exports": [],
+      "entryPoint": "src/main.tsx",
+      "cssBundle": "dist/assets/app.css",
+      "inputs": {
+        "node_modules/react/cjs/react.production.js": {
+          "bytesInOutput": 7590
+        },
+        "node_modules/react/index.js": {
+          "bytesInOutput": 51
+        },
+        "node_modules/scheduler/cjs/scheduler.production.js": {
+          "bytesInOutput": 3638
+        },
+        "node_modules/scheduler/index.js": {
+          "bytesInOutput": 51
+        },
+        "node_modules/react-dom/cjs/react-dom.production.js": {
+          "bytesInOutput": 3343
+        },
+        "node_modules/react-dom/index.js": {
+          "bytesInOutput": 253
+        },
+        "node_modules/react-dom/cjs/react-dom-client.production.js": {
+          "bytesInOutput": 176523
+        },
+        "node_modules/react-dom/client.js": {
+          "bytesInOutput": 253
+        },
+        "node_modules/react/cjs/react-jsx-runtime.production.js": {
+          "bytesInOutput": 364
+        },
+        "node_modules/react/jsx-runtime.js": {
+          "bytesInOutput": 51
+        },
+        "src/main.tsx": {
+          "bytesInOutput": 172
+        },
+        "src/App.tsx": {
+          "bytesInOutput": 6867
+        },
+        "src/data/terms.json": {
+          "bytesInOutput": 93597
+        },
+        "src/data/additionalTerms.json": {
+          "bytesInOutput": 224400
+        },
+        "src/data/additionalTerms2.json": {
+          "bytesInOutput": 225868
+        },
+        "src/data/categories.ts": {
+          "bytesInOutput": 242
+        },
+        "src/data/visuals.ts": {
+          "bytesInOutput": 12791
+        },
+        "src/styles.css": {
+          "bytesInOutput": 0
+        }
+      },
+      "bytes": 758160
+    },
+    "dist/assets/app.css.map": {
+      "imports": [],
+      "exports": [],
+      "inputs": {},
+      "bytes": 19200
+    },
+    "dist/assets/app.css": {
+      "imports": [],
+      "inputs": {
+        "src/styles.css": {
+          "bytesInOutput": 8822
+        }
+      },
+      "bytes": 8859
+    }
+  }
+}
